@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Démarrer l’interface Laravel",
+			"type": "shell",
+			"command": "make",
+			"args": [
+				"bootstrap"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
