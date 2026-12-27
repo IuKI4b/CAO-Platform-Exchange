@@ -1,4 +1,4 @@
-# Textile platform
+# CAO-Platform-Exchange
 
 Plateforme de conversion de fichiers textile (DXF, patrons) : front client Vue/Inertia,
 back-office Filament, modules de conversion Python, paiement Stripe.
